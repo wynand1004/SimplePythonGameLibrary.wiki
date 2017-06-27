@@ -53,8 +53,9 @@ This is called automatically by the SGE.tick() method.
 
     game.update_screen()
 
-**play_sound(soundfile) #.wav file**
-The soundfile should be in the same folder as the SGE.py file and your game file.
+**play_sound(soundfile)**
+
+The soundfile should be a .wav file in the same folder as the SGE.py file and your game file.  Depending on your system configuration, .mp3, .ogg, .aiff, etc. files may also work.  .Wav files are recommended for maximum cross platform compatibility.
 
     game.play_sound("explosion.wav")
 
@@ -72,7 +73,7 @@ Prints the Game Title, Window Dimensions, Number of Sprites, and Frames Per Seco
     game.print_game_info()
 
 **Collision Checking** 
-Collision checking uses an [Axis Aligned Bounding Box](http://www.gamasutra.com/view/feature/131833/when_two_hearts_collide_.php) 
+Collision checking uses an [Axis Aligned Bounding Box](http://www.gamasutra.com/view/feature/131833/when_two_hearts_collide_.php) and returns True or False.
 
     game.is_collision(sprite_1, sprite_2)
 
@@ -125,6 +126,6 @@ The destroy method hides the sprite, moves it off the screen, and sets its state
 
     sprite.set_image("image.gif", width, height)
 
-Follow me on Twitter @tokyoedtech
+Follow me on Twitter [@tokyoedtech](https://twitter.com/tokyoedtech)
 
-Various tutorials available on my YouTube Channel at https://www.youtube.com/channel/UC2vm-0XX5RkWCXWwtBZGOXg
+Various tutorials available on my [YouTube Channel](https://www.youtube.com/channel/UC2vm-0XX5RkWCXWwtBZGOXg)
