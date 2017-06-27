@@ -1,6 +1,6 @@
 Welcome to the SGE wiki!
 
-SGE is a simple Python game engine / framwork used for creating simple 2D games. It is built on the Python Turtle module and is compatible with Python 2.x and 3.x.
+SGE is a simple Python game engine / framework used for creating simple 2D games. It is built on the Python Turtle module and is compatible with Python 2.x and 3.x.
 
 # Overview:
 
