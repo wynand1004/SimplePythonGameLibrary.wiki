@@ -1,6 +1,6 @@
 Welcome to the SGE wiki!
 
-A simple Python game engine used for creating simple 2D games. It is built on the Python Turtle module. It is compatible with Python 2.x and 3.x.
+SGE is a simple Python game engine / framwork used for creating simple 2D games. It is built on the Python Turtle module and is compatible with Python 2.x and 3.x.
 
 # Overview:
 
@@ -26,7 +26,7 @@ The purpose of the Simple Game Engine is to give beginning Python coders a simpl
     SCREEN_HEIGHT # Height of the screen in pixels (int)
     time # Time in seconds (float)
 
-### SGE Methods
+### SGE Methods and Attibutes
 
 #### Keyboard Bindings
 
@@ -40,39 +40,58 @@ The purpose of the Simple Game Engine is to give beginning Python coders a simpl
     SGE.KEY_RIGHT = "Right"
     SGE.KEY_SPACE = "space"
 
-set_title(title)
+**set_title(title)**
+
     game.set_title("My Game Title")
 
-set_score(score)
+**set_score(score)**
+
     game.set_score(100)
 
-update_screen()
+**update_screen()**
+This is called automatically by the SGE.tick() method.
+
     game.update_screen()
 
-play_sound(soundfile) #.wav file
+**play_sound(soundfile) #.wav file**
+The soundfile should be in the same folder as the SGE.py file and your game file.
+
     game.play_sound("explosion.wav")
 
-stop_all_sounds()
+**stop_all_sounds()**
+
     game.stop_all_sounds()
 
-clear_terminal_screen()
+**clear_terminal_screen()**
+
     game.clear_terminal_screen()
 
-print_game_info()
+**print_game_info()**
+Prints the Game Title, Window Dimensions, Number of Sprites, and Frames Per Second.
+
     game.print_game_info()
 
-is_collision(sprite_1, sprite_2)
-    game.is_collision(player, enemy)
+**Collision Checking** 
+Collision checking uses an [Axis Aligned Bounding Box](http://www.gamasutra.com/view/feature/131833/when_two_hearts_collide_.php) 
+
+    game.is_collision(sprite_1, sprite_2)
+
+**exit()**
+This will stop all sounds and exit the game.
+
+    game.exit()
 
 ###SGE.Sprite Class
 
-####Create a Sprite It is recommended to create child class first
+####Create a Sprite:
 
+The following example shows how to create a sprite (child of the SGE.Sprite class). Sprites are automatically added to the SGE.sprites list.  Each frame of the game calls the .tick() method for all sprites whose state is not None.
+ 
     class Player(SGE.Sprite):
         def __init__(self, shape, color, x, y):
             SGE.Sprite.__init__(self, shape, color, x, y)
-# Shape, Color, starting x coordinate, starting y coordinate
-    player = Player("triangle", "red", -400, 100)
+    # Shape, Color, starting x coordinate, starting y coordinate
+    player = Player("triangle", "red", -400, 0)
 
 ####Sprite Attributes
 
@@ -82,21 +101,27 @@ is_collision(sprite_1, sprite_2)
     acceleration # acceleration (float)
     width # width in pixels (float)
     height # height in pixels (float)
-    state # object state - default is "active" (string) or None
+    state # object state - default is "active" Use None for sprites that are no longer needed.
     friction # friction (float)
     solid # (bool)
 
 ####Sprite Methods
 
-Move
+**Tick**
+This method is called once for each frame automatically for all sprites whose state is not None.
+
+    sprite.tick()
+
+**Move**
 
     sprite.move()
 
-Destroy
+**Destroy**
+The destroy method hides the sprite, moves it off the screen, and sets its state to None.
 
     sprite.destroy()
 
-Set Image
+**Set Image**
 
     sprite.set_image("image.gif", width, height)
 
