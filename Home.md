@@ -130,7 +130,7 @@ The destroy method hides the sprite, moves it off the screen, and sets its state
 
 **Set Image**
 
-This method changes the shape of the sprite to an external image.  The image must be a .gif.  There is no method to rotate the image.
+This method changes the shape of the sprite to an external image.  The image must be a .gif.  There is no method to rotate the image. Also, the width and height are the actual dimensions of the image (in pixels).  There is no method to resize an image.
 
     sprite.set_image("image.gif", width, height)
 
