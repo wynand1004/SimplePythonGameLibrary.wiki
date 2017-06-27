@@ -68,16 +68,19 @@ The soundfile should be a .wav file in the same folder as the SGE.py file and yo
     game.clear_terminal_screen()
 
 **print_game_info()**
+
 Prints the Game Title, Window Dimensions, Number of Sprites, and Frames Per Second.
 
     game.print_game_info()
 
 **Collision Checking** 
+
 Collision checking uses an [Axis Aligned Bounding Box](http://www.gamasutra.com/view/feature/131833/when_two_hearts_collide_.php) and returns True or False.
 
     game.is_collision(sprite_1, sprite_2)
 
 **exit()**
+
 This will stop all sounds and exit the game.
 
     game.exit()
@@ -109,6 +112,7 @@ The following example shows how to create a sprite (child of the SGE.Sprite clas
 ####Sprite Methods
 
 **Tick**
+
 This method is called once for each frame automatically for all sprites whose state is not None.
 
     sprite.tick()
@@ -118,7 +122,8 @@ This method is called once for each frame automatically for all sprites whose st
     sprite.move()
 
 **Destroy**
-The destroy method hides the sprite, moves it off the screen, and sets its state to None.
+
+The destroy method hides the sprite, moves it off the screen, and sets its state to None. There is no way to delete a sprite from memory - this is a limitation of the Turtle Module.
 
     sprite.destroy()
 
