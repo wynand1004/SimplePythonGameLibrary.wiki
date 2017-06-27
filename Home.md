@@ -1,4 +1,4 @@
-Welcome to the SGE wiki!
+**Welcome to the SGE wiki!**
 
 SGE is a simple Python game engine / framework used for creating simple 2D games. It is built on the Python Turtle module and is compatible with Python 2.x and 3.x.
 
@@ -85,9 +85,9 @@ This will stop all sounds and exit the game.
 
     game.exit()
 
-###SGE.Sprite Class
+### SGE.Sprite Class
 
-####Create a Sprite:
+#### Create a Sprite:
 
 The following example shows how to create a sprite (child of the SGE.Sprite class). Sprites are automatically added to the SGE.sprites list.  Each frame of the game calls the .tick() method for all sprites whose state is not None.
  
@@ -97,7 +97,7 @@ The following example shows how to create a sprite (child of the SGE.Sprite clas
     # Shape, Color, starting x coordinate, starting y coordinate
     player = Player("triangle", "red", -400, 0)
 
-####Sprite Attributes
+#### Sprite Attributes
 
     dx # x velocity (float)
     dy # y velocity (float)
@@ -109,7 +109,7 @@ The following example shows how to create a sprite (child of the SGE.Sprite clas
     friction # friction (float)
     solid # (bool)
 
-####Sprite Methods
+#### Sprite Methods
 
 **Tick**
 
