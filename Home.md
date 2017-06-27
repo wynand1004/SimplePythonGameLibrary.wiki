@@ -94,6 +94,7 @@ The following example shows how to create a sprite (child of the SGE.Sprite clas
     class Player(SGE.Sprite):
         def __init__(self, shape, color, x, y):
             SGE.Sprite.__init__(self, shape, color, x, y)
+
     # Shape, Color, starting x coordinate, starting y coordinate
     player = Player("triangle", "red", -400, 0)
 
