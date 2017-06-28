@@ -98,6 +98,8 @@ This will stop all sounds and exit the game.
 
 ### SGE.Sprite Class
 
+Note: The Sprite Class is a child of the turtle module's Turtle class. So, all methods and attributes of the Turte class are inherited by the Sprite class.  One exception is the .speed() method. For more information on the Turtle class, see the [Python Turtle Module Documentation](https://docs.python.org/3.5/library/turtle.html).
+
 #### Create a Sprite:
 
 The following example shows how to create a sprite (child of the SGE.Sprite class). Sprites are automatically added to the SGE.sprites list.  Each frame of the game calls the .tick() method for all sprites whose state is not None.
