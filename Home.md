@@ -6,6 +6,17 @@ SGE is a simple Python game engine / framework used for creating simple 2D games
 
 The purpose of the Simple Game Engine is to give beginning Python coders a simple framework to make basic 2D games. It is intended as an alternative to Pygame. As it is built on the Turtle module, it has the same features and limitations of that module. It does not require any external libraries to be added. 
 
+# Changelog:
+
+**Version 0.4**
+
+Added a basic Label class for adding text to the screen.
+Small engine improvements (turtle.setundobuffer(0))
+
+**Version 0.3**
+
+Initial version with basic game framework and Sprite class.
+
 ## Documentation:
 
 ### SGE Class
