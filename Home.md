@@ -8,6 +8,14 @@ The purpose of the Simple Game Engine is to give beginning Python coders a simpl
 
 # Changelog:
 
+**Version 0.5**
+
+A way to save and load data added
+.save_data(key, value)
+.load_data()
+
+More work on the Splash Screen Done (Not finished yet)
+
 **Version 0.4**
 
 Added a basic Label class for adding text to the screen.
