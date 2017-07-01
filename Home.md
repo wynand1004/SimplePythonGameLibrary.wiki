@@ -1,4 +1,4 @@
-**Welcome to the SGE wiki!**
+**Welcome to the SPGL wiki!**
 
 SGE is a simple Python game engine / framework used for creating simple 2D games. It is built on the Python Turtle module and is compatible with Python 2.x and 3.x.
 
@@ -7,6 +7,32 @@ SGE is a simple Python game engine / framework used for creating simple 2D games
 The purpose of the Simple Game Engine is to give beginning Python coders a simple framework to make basic 2D games. It is intended as an alternative to Pygame. As it is built on the Turtle module, it has the same features and limitations of that module. It does not require any external libraries to be added. 
 
 # Changelog:
+
+**Version 0.6**
+
+SPGL.py
+
+SPGL Class
+
+ - Added error logging
+ - Added basic button class
+ - Added methd for clicking on the screen
+ - Simplified .load_data method
+ - .print_game_info() shows more information, including error logs
+ - Added default splash screen
+ - Added modal popups (ask_yes_no, show_info, show_warning)
+
+Sprite class
+
+ - init can now take image file (.gif only) as shape argument (along with width and height arguents)
+
+Label class
+
+ - Labels stored in SPGL.labels and automatically updated each tick
+
+Button class
+
+ - Simple button class added
 
 **Version 0.5**
 
@@ -27,15 +53,15 @@ Initial version with basic game framework and Sprite class.
 
 ## Documentation:
 
-### SGE Class
+### SPGL Class
 
 #### Initial Game Setup:
 
-    from SGE import *
+    from SPGL import *
     # WINDOW_WIDTH, WINDOW_HEIGHT, Background Color, and Window Title
-    game = SGE(800, 600, "blue", "SGE Game Demo") 
+    game = SPGL(800, 600, "blue", "SGE Game Demo") 
 
-### SGE Attributes
+### SPGL Attributes
 
     title # Window title text (string)
     gravity # Game gravity constanst (float)
@@ -45,7 +71,7 @@ Initial version with basic game framework and Sprite class.
     SCREEN_HEIGHT # Height of the screen in pixels (int)
     time # Time in seconds (float)
 
-### SGE Methods and Attibutes
+### SPGL Methods and Attibutes
 
 #### Keyboard Bindings
 
@@ -53,28 +79,24 @@ Initial version with basic game framework and Sprite class.
 
 #### Built-in Key Definitions
 
-    SGE.KEY_UP = "Up"
-    SGE.KEY_DOWN = "Down"
-    SGE.KEY_LEFT = "Left"
-    SGE.KEY_RIGHT = "Right"
-    SGE.KEY_SPACE = "space"
+    SPGL.KEY_UP = "Up"
+    SPGL.KEY_DOWN = "Down"
+    SPGL.KEY_LEFT = "Left"
+    SPGL.KEY_RIGHT = "Right"
+    SPGL.KEY_SPACE = "space"
 
 **set_title(title)**
 
     game.set_title("My Game Title")
 
-**set_score(score)**
-
-    game.set_score(100)
-
 **update_screen()**
-This is called automatically by the SGE.tick() method.
+This is called automatically by the SPGL.tick() method.
 
     game.update_screen()
 
 **play_sound(soundfile)**
 
-The soundfile should be a .wav file in the same folder as the SGE.py file and your game file.  Depending on your system configuration, .mp3, .ogg, .aiff, etc. files may also work.  .Wav files are recommended for maximum cross platform compatibility.
+The soundfile should be a .wav file in the same folder as the SPGL.py file and your game file.  Depending on your system configuration, .mp3, .ogg, .aiff, etc. files may also work.  .Wav files are recommended for maximum cross platform compatibility.
 
     game.play_sound("explosion.wav")
 
@@ -110,9 +132,9 @@ Note: The Sprite Class is a child of the turtle module's Turtle class. So, all m
 
 #### Create a Sprite:
 
-The following example shows how to create a sprite (child of the SGE.Sprite class). Sprites are automatically added to the SGE.sprites list.  Each frame of the game calls the .tick() method for all sprites whose state is not None.
+The following example shows how to create a sprite (child of the SGE.Sprite class). Sprites are automatically added to the SPGL.sprites list.  Each frame of the game calls the .tick() method for all sprites whose state is not None.
  
-    class Player(SGE.Sprite):
+    class Player(SPGL.Sprite):
         def __init__(self, shape, color, x, y):
             SGE.Sprite.__init__(self, shape, color, x, y)
 
