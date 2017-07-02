@@ -7,6 +7,39 @@ SPGL (Simple Python Game Library) is a simple Python game library / framework us
 The purpose of the Simple Python Game Library is to give beginning Python coders a simple framework to make basic 2D games. It is intended as an alternative to Pygame. As it is built on the Turtle module, it has the same features and limitations of that module. It does not require any external libraries to be added. 
 
 # Changelog:
+**Version 0.7**
+
+This was a major update to the structure of the code. The code is structured a bit more logically to facility importing into the main namespace and to keep the code more consistent.  Progroms written for Version 0.6 and below are *not* compatible with this version.
+
+There are 2 ways to import the code:
+
+**1) Keep a separate namespace**
+
+    import SPGL
+
+    class Player(SPGL.Sprite):
+        def __init__(self, shape, color, x, y):
+            SPGL.Sprite.__init__(self, shape, color, x, y)
+
+    # Initial Game setup
+    game = SPGL.Game()
+
+    # Keyboard Binding
+    game.set_keyboard_binding(SPGL.KEY_UP, player.accelerate)
+
+**2) Import into the main namespace**
+
+    from SPGL import *
+
+    class Player(Sprite):
+        def __init__(self, shape, color, x, y):
+            Sprite.__init__(self, shape, color, x, y)
+
+    # Initial Game setup
+    game = Game()
+
+    # Keyboard Binding
+    game.set_keyboard_binding(KEY_UP, player.accelerate)
 
 **Version 0.6**
 
@@ -28,7 +61,7 @@ Sprite class
 
 Label class
 
- - Labels stored in SPGL.labels and automatically updated each tick
+ - Labels stored in Game.labels and automatically updated each tick
 
 Button class
 
@@ -59,7 +92,7 @@ Initial version with basic game framework and Sprite class.
 
     from SPGL import *
     # WINDOW_WIDTH, WINDOW_HEIGHT, Background Color, and Window Title
-    game = SPGL(800, 600, "blue", "SGE Game Demo") 
+    game = Game(800, 600, "blue", "SGE Game Demo") 
 
 ### SPGL Attributes
 
@@ -102,7 +135,7 @@ The soundfile should be a .wav file in the same folder as the SPGL.py file and y
 
 **stop_all_sounds()**
 
-    game.stop_all_sounds()
+    game.stop_all_sounds() # Not implemented in Windows yet
 
 **clear_terminal_screen()**
 
@@ -126,17 +159,17 @@ This will stop all sounds and exit the game.
 
     game.exit()
 
-### SGE.Sprite Class
+### SPGL.Sprite Class
 
 Note: The Sprite Class is a child of the turtle module's Turtle class. So, all methods and attributes of the Turte class are inherited by the Sprite class.  One exception is the .speed() method. For more information on the Turtle class, see the [Python Turtle Module Documentation](https://docs.python.org/3.5/library/turtle.html).
 
 #### Create a Sprite:
 
-The following example shows how to create a sprite (child of the SGE.Sprite class). Sprites are automatically added to the SPGL.sprites list.  Each frame of the game calls the .tick() method for all sprites whose state is not None.
+The following example shows how to create a sprite (child of the SPGL.Sprite class). Sprites are automatically added to the Game.sprites list.  Each frame of the game calls the .tick() method for all sprites whose state is not None.
  
     class Player(SPGL.Sprite):
         def __init__(self, shape, color, x, y):
-            SGE.Sprite.__init__(self, shape, color, x, y)
+            SPGL.Sprite.__init__(self, shape, color, x, y)
 
     # Shape, Color, starting x coordinate, starting y coordinate
     player = Player("triangle", "red", -400, 0)
@@ -177,6 +210,10 @@ This method changes the shape of the sprite to an external image.  The image mus
 
     sprite.set_image("image.gif", width, height)
 
-Follow me on Twitter [@tokyoedtech](https://twitter.com/tokyoedtech)
+## Connect with Me
 
-Various tutorials available on my [YouTube Channel](https://www.youtube.com/channel/UC2vm-0XX5RkWCXWwtBZGOXg)
+ - Subscribe to my [YouTube Channel](https://www.youtube.com/channel/UC2vm-0XX5RkWCXWwtBZGOXg).
+
+ - Follow me on Twitter - [@tokyoedtech](https://twitter.com/tokyoedtech).
+
+ - Check out my [blog](http://www.christianthompson.com/).
