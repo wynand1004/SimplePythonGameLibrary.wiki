@@ -49,7 +49,7 @@ SPGL Class
 
  - Added error logging
  - Added basic button class
- - Added methd for clicking on the screen
+ - Added method for clicking on the screen
  - Simplified .load_data method
  - .print_game_info() shows more information, including error logs
  - Added default splash screen
