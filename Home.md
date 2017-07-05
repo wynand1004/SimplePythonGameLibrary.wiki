@@ -127,9 +127,9 @@ This is called automatically by the SPGL.tick() method.
 
     game.update_screen()
 
-**play_sound(soundfile)**
+**play_sound(soundfile[, time])**
 
-The soundfile should be a .wav file in the same folder as the SPGL.py file and your game file.  Depending on your system configuration, .mp3, .ogg, .aiff, etc. files may also work.  .Wav files are recommended for maximum cross platform compatibility.
+The soundfile should be a .wav file in the same folder as the SPGL.py file and your game file.  Depending on your system configuration, .mp3, .ogg, .aiff, etc. files may also work.  .Wav files are recommended for maximum cross platform compatibility. If time is greater than zero, then the sound will repeat after time seconds. This would be mostly used for adding background music.
 
     game.play_sound("explosion.wav")
 
