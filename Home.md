@@ -9,7 +9,7 @@ The purpose of the Simple Python Game Library is to give beginning Python coders
 # Changelog:
 **Version 0.7**
 
-This was a major update to the structure of the code. The code is structured a bit more logically to facility importing into the main namespace and to keep the code more consistent.  Progroms written for Version 0.6 and below are *not* compatible with this version.
+This was a major update to the structure of the code. The code is structured a bit more logically to facility importing into the global namespace and to keep the code more consistent.  Progroms written for Version 0.6 and below are *not* compatible with this version.
 
 There are 2 ways to import the code:
 
@@ -27,7 +27,7 @@ There are 2 ways to import the code:
     # Keyboard Binding
     game.set_keyboard_binding(SPGL.KEY_UP, player.accelerate)
 
-**2) Import into the main namespace**
+**2) Import into the global namespace**
 
     from SPGL import *
 
