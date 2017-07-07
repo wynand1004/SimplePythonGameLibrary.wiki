@@ -1,9 +1,9 @@
 ## SPGL Classes
 
  - [Game Class](#game-class)
- - [Sprite Class](#spgl.sprite-class)
- - [Label Class](#spgl.label-class)
- - [Button Class](#spgl.button-class)
+ - [Sprite Class](#spglsprite-class)
+ - [Label Class](#spgllabel-class)
+ - [Button Class](#spglbutton-class)
 
 ### Game Class
 
@@ -128,6 +128,11 @@ The destroy method hides the sprite, moves it off the screen, and sets its state
 This method changes the shape of the sprite to an external image.  The image must be a .gif.  There is no method to rotate the image. Also, the width and height are the actual dimensions of the image (in pixels).  There is no method to resize an image.
 
     sprite.set_image("image.gif", width, height)
+
+### SPGL.Label Class
+
+### SPGL.Button Class
+
 
 ## Connect with Me
 
