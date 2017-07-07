@@ -6,6 +6,10 @@ SPGL (Simple Python Game Library) is a simple Python game library / framework us
 
 The purpose of the Simple Python Game Library is to give beginning Python coders a simple framework to make basic 2D games. It is intended as an alternative to Pygame. As it is built on the Turtle module, it has the same features and limitations of that module. It does not require any external libraries to be added. 
 
+# API Reference
+
+[API Reference available here.](https://github.com/wynand1004/SPGL/wiki/API-Reference)
+
 # Changelog:
 **Version 0.7**
 
