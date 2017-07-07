@@ -11,9 +11,12 @@
 
 #### Initial Game Setup:
 
-    from SPGL import *
-    # WINDOW_WIDTH, WINDOW_HEIGHT, Background Color, and Window Title
-    game = Game(800, 600, "blue", "SGE Game Demo", 5) 
+    # Import into a separate namespace
+    import SPGL
+
+    # Initial Game setup
+    game = SPGL.Game(800, 600, "black", "My Game Title", 5)
+ 
 
 ### SPGL Attributes
 
