@@ -1,9 +1,9 @@
 ## SPGL Classes
 
- - [Game Class](### Game Class)
- - [Sprite Class](### SPGL.Sprite Class)
- - [Label Class]()
- - [Button Class]()
+ - [Game Class](#game-class)
+ - [Sprite Class](#spgl.sprite-class)
+ - [Label Class](#spgl.label-class)
+ - [Button Class](#spgl.button-class)
 
 ### Game Class
 
