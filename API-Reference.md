@@ -7,11 +7,13 @@
 
 ### Game Class
 
+    def __init__(self[, screen_width = 800, screen_height = 600, background_color = "black", title = "Simple Game Engine by /u/wynand1004 AKA @TokyoEdTech", splash_time = 3]):
+
 #### Initial Game Setup:
 
     from SPGL import *
     # WINDOW_WIDTH, WINDOW_HEIGHT, Background Color, and Window Title
-    game = Game(800, 600, "blue", "SGE Game Demo") 
+    game = Game(800, 600, "blue", "SGE Game Demo", 5) 
 
 ### SPGL Attributes
 
