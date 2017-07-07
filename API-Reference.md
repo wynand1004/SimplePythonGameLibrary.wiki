@@ -66,11 +66,15 @@ Prints the Game Title, Window Dimensions, Number of Sprites, and Frames Per Seco
 
     game.print_game_info()
 
-**Collision Checking** 
+**is_collision(sprite_1, sprite_2)** 
 
-Collision checking uses an [Axis Aligned Bounding Box](http://www.gamasutra.com/view/feature/131833/when_two_hearts_collide_.php) and returns True or False.
+is_collision uses an [Axis Aligned Bounding Box](http://www.gamasutra.com/view/feature/131833/when_two_hearts_collide_.php) and returns True or False.
 
     game.is_collision(sprite_1, sprite_2)
+
+**is_circle_collision(sprite_1, sprite_2, distance)**
+
+is_circle_collision uses the [Pythagorean Theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) to calculate the distance between the center of two sprites. If the distance is less than the given value, the function will return True, otherwise it will return False.
 
 **exit()**
 
@@ -131,8 +135,43 @@ This method changes the shape of the sprite to an external image.  The image mus
 
 ### SPGL.Label Class
 
+The SPGL.Label Class provides a simple way to display text on the screen.
+
+#### Create a Label
+
+    class Label(turtle.Turtle):
+        def __init__(self, text, color, x = 0, y = 0 [, font_name = "Arial", font_size = 12, font_type = "normal", align = "left"]):
+
+The Font information is option. The default is Arial, 12pt, Normal Font.
+
+    label_name = SPGL.Label("I am a white label.", "white", -280, 280)
+
+#### Label Attributes
+
+    text # the text to be displayed
+
+#### Label Methods
+
+    update(text) # Updates the text in the label
+
 ### SPGL.Button Class
 
+The SPGL.Button Class provides a simple graphical button that can be clicked. The button can use the turtle primitives (square, circe, triangle, etc.) or a custom .gif image can be used.
+
+    class Button(turtle.Turtle):
+        def __init__(self,shape, color[, x = 0, y = 0]):
+
+#### Create a Button
+
+    button_name = SPGL.Button("square", "blue", -100, 100)
+
+#### Button Attributes
+
+#### Button Methods
+
+    set_image(image) # Change the image
+
+    click(x, y) # What to do if image is clicked.  Arguments passed automatically.
 
 ## Connect with Me
 
