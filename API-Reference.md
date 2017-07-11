@@ -84,19 +84,19 @@ The soundfile should be a .wav file in the same folder as the SPGL.py file and y
 
 **Pop ups**
 
-    game.ask_yes_no(self, title, message)
+    game.ask_yes_no(title, message)
 
-    game.show_info(self, title, message)
+    game.show_info(title, message)
 
-    game.show_warning(self, title, message)
+    game.show_warning(title, message)
 
-    game.show_error(self, title, message)
+    game.show_error(title, message)
 
-    game.ask_question(self, title, message)
+    game.ask_question(title, message)
 
-    game.ask_ok_cancel(self, title, message):
+    game.ask_ok_cancel(title, message):
 
-    game.ask_retry_cancel(self, title, message):
+    game.ask_retry_cancel(title, message):
 
 **clear_terminal_screen()**
 
