@@ -182,7 +182,7 @@ The Font information is optional. The default is Arial, 12pt, Normal Font.
 
 ### SPGL.Button Class
 
-The SPGL.Button Class provides a simple graphical button that can be clicked. The button can use the turtle primitives (square, circe, triangle, etc.) or a custom .gif image can be used.
+The SPGL.Button Class provides a simple graphical button that can be clicked. The button can use the turtle primitives (square, circle, triangle, etc.) or a custom .gif image can be used.
 
     class Button(turtle.Turtle):
         def __init__(self,shape, color, x = 0, y = 0):
