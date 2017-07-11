@@ -7,7 +7,7 @@
 
 ### Game Class
 
-    def __init__(self[, screen_width = 800, screen_height = 600, background_color = "black", title = "Simple Game Engine by /u/wynand1004 AKA @TokyoEdTech", splash_time = 3]):
+    def __init__(self, screen_width = 800, screen_height = 600, background_color = "black", title = "Simple Game Engine by /u/wynand1004 AKA @TokyoEdTech", splash_time = 3):
 
 #### Initial Game Setup:
 
@@ -51,7 +51,7 @@ This is called automatically by the SPGL.tick() method.
 
     game.update_screen()
 
-**play_sound(soundfile[, time])**
+**play_sound(soundfile, time = 0)**
 
 The soundfile should be a .wav file in the same folder as the SPGL.py file and your game file.  Depending on your system configuration, .mp3, .ogg, .aiff, etc. files may also work.  .Wav files are recommended for maximum cross platform compatibility. If time is greater than zero, then the sound will repeat after time seconds. This would be mostly used for adding background music.
 
@@ -145,9 +145,9 @@ The SPGL.Label Class provides a simple way to display text on the screen.
 #### Create a Label
 
     class Label(turtle.Turtle):
-        def __init__(self, text, color, x = 0, y = 0 [, font_name = "Arial", font_size = 12, font_type = "normal", align = "left"]):
+        def __init__(self, text, color, x = 0, y = 0, font_name = "Arial", font_size = 12, font_type = "normal", align = "left"):
 
-The Font information is option. The default is Arial, 12pt, Normal Font.
+The Font information is optional. The default is Arial, 12pt, Normal Font.
 
     label_name = SPGL.Label("I am a white label.", "white", -280, 280)
 
@@ -164,7 +164,7 @@ The Font information is option. The default is Arial, 12pt, Normal Font.
 The SPGL.Button Class provides a simple graphical button that can be clicked. The button can use the turtle primitives (square, circe, triangle, etc.) or a custom .gif image can be used.
 
     class Button(turtle.Turtle):
-        def __init__(self,shape, color[, x = 0, y = 0]):
+        def __init__(self,shape, color, x = 0, y = 0):
 
 #### Create a Button
 
