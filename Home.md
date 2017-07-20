@@ -7,6 +7,13 @@ The purpose of the Simple Python Game Library is to give beginning Python coders
 [API Reference available here.](https://github.com/wynand1004/SPGL/wiki/API-Reference)
 
 # Changelog:
+**Version 0.8.1**
+
+In accordance with PEP8, the module name has changed to lowercase.  Programs written for Version 0.7.1 and below are *not* compatible.
+
+Added a new method to create a popup dialog to let the user choose a file.
+ - spgl.ask_open_filename()
+
 **Version 0.7**
 
 This was a major update to the structure of the code. The code is structured a bit more logically to facilitate importing into the global namespace and to keep the code more consistent.  Programs written for Version 0.6 and below are *not* compatible with this version.
