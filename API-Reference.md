@@ -98,6 +98,9 @@ The soundfile should be a .wav file in the same folder as the SPGL.py file and y
 
     game.ask_retry_cancel(title, message):
 
+    game.game.ask_open_filename()
+     - Returns file path to chosen file
+
 **clear_terminal_screen()**
 
     game.clear_terminal_screen()
