@@ -12,10 +12,10 @@
 #### Initial Game Setup:
 
     # Import into a separate namespace
-    import SPGL
+    import spgl
 
     # Initial Game setup
-    game = SPGL.Game(800, 600, "black", "My Game Title", 5)
+    game = spgl.Game(800, 600, "black", "My Game Title", 5)
  
 
 ### SPGL Attributes
@@ -36,11 +36,11 @@
 
 #### Built-in Key Definitions
 
-    SPGL.KEY_UP = "Up"
-    SPGL.KEY_DOWN = "Down"
-    SPGL.KEY_LEFT = "Left"
-    SPGL.KEY_RIGHT = "Right"
-    SPGL.KEY_SPACE = "space"
+    KEY_UP = "Up"
+    KEY_DOWN = "Down"
+    KEY_LEFT = "Left"
+    KEY_RIGHT = "Right"
+    KEY_SPACE = "space"
     KEY_ENTER = "Return"
     KEY_RETURN = "Return"
     KEY_SHIFT_LEFT = "Shift_L"
@@ -135,9 +135,9 @@ Note: The Sprite Class is a child of the turtle module's Turtle class. So, all m
 
 The following example shows how to create a sprite (child of the SPGL.Sprite class). Sprites are automatically added to the Game.sprites list.  Each frame of the game calls the .tick() method for all sprites whose state is not None.
  
-    class Player(SPGL.Sprite):
+    class Player(spgl.Sprite):
         def __init__(self, shape, color, x, y):
-            SPGL.Sprite.__init__(self, shape, color, x, y)
+            spgl.Sprite.__init__(self, shape, color, x, y)
 
     # Shape, Color, starting x coordinate, starting y coordinate
     player = Player("triangle", "red", -400, 0)
@@ -189,7 +189,7 @@ The SPGL.Label Class provides a simple way to display text on the screen.
 
 The Font information is optional. The default is Arial, 12pt, Normal Font.
 
-    label_name = SPGL.Label("I am a white label.", "white", -280, 280)
+    label_name = spgl.Label("I am a white label.", "white", -280, 280)
 
 #### Label Attributes
 
@@ -208,7 +208,7 @@ The SPGL.Button Class provides a simple graphical button that can be clicked. Th
 
 #### Create a Button
 
-    button_name = SPGL.Button("square", "blue", -100, 100)
+    button_name = spgl.Button("square", "blue", -100, 100)
 
 #### Button Attributes
 
