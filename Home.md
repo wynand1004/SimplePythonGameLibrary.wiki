@@ -7,6 +7,9 @@ The purpose of the Simple Python Game Library is to give beginning Python coders
 [API Reference available here.](https://github.com/wynand1004/SPGL/wiki/API-Reference)
 
 # Changelog:
+**Version 0.8.2**
+Used platform module to determine the user's platform.  This fixed an issue with sound playing on Mac OSX.
+
 **Version 0.8.1**
 
 In accordance with PEP8, the module name has changed to lowercase.  Programs written for Version 0.7.1 and below are *not* compatible.
