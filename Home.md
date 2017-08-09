@@ -8,10 +8,13 @@ The purpose of the Simple Python Game Library is to give beginning Python coders
 
 # Changelog:
 **Version 0.8.3**
+
 Added .set_background method
+
 Updated SPGL_Demo2.py and renamed it as Debris (placed in its own game folder)
 
 **Version 0.8.2**
+
 Used platform module to determine the user's platform.  This fixed an issue with sound playing on Mac OSX.
 
 **Version 0.8.1**
