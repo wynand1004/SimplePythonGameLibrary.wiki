@@ -7,6 +7,10 @@ The purpose of the Simple Python Game Library is to give beginning Python coders
 [API Reference available here.](https://github.com/wynand1004/SPGL/wiki/API-Reference)
 
 # Changelog:
+**Version 0.8.4**
+
+Updated set_keyboard_binding method to allow for any order of arguments. The original version was reversed from tkinter causing confusion.  This approach maintains backwards compatibility.
+
 **Version 0.8.3**
 
 Added .set_background method
