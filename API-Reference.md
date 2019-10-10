@@ -121,6 +121,12 @@ is_collision uses an [Axis Aligned Bounding Box](http://www.gamasutra.com/view/f
 
 is_circle_collision uses the [Pythagorean Theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) to calculate the distance between the center of two sprites. If the distance is less than the given value, the function will return True, otherwise it will return False.
 
+**after(function, milliseconds)**
+
+This will call a function after the specified number of milliseconds.
+
+game.after(function, milliseconds) # Note, the function should NOT have parentheses
+
 **exit()**
 
 This will stop all sounds and exit the game.
